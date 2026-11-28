@@ -6,9 +6,12 @@
 
 <p align="left"> <a href="https://twitter.com/sachin_someone" target="blank"><img src="https://img.shields.io/twitter/follow/sachin_someone?logo=twitter&style=for-the-badge" alt="sachin_someone" /></a> </p>
 
-- 🔭 I’m currently working at **MESA Lab, UC, Merced**
+- 🔭 Ph.D. researcher in Electrical Engineering & Computer Science at University of California, Merced **focusing on the intersection of autonomous robotics, remote sensing, and computer vision**.
 
-- 🌱 I’m currently learning **Physics Informed Neural Networks, Explainability and Uncertainty Quantification in ML models, Satellite detection of greenhouse gases, UGV and sUAS field robotics for environmental monitoring**
+- 🌱 My research centers on developing intelligent navigation and perception systems for **Earth Observations, environmental monitoring, specifically leveraging remotely sensed hyperspectral imaging and autonomous UAVs/UGVs for real-time green house gases(GhGs) like Methane,  emission detection and quantification.**
+
+- 🧠 Core Skills & Interests : **Physics-informed ML, Autonomous  Navigation & Control, ROS 2,  Uncertainty Quantification, Remote Sensing, Hyperspectral Image Processing, computer vision**
+
 
 - 📝 I regularly write articles on [https://medium.com/@suchingiri.me](https://medium.com/@suchingiri.me)
 
