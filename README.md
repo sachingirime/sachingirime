@@ -17,7 +17,7 @@
 
 - 🚀 Visit my personal website at [https://sachingiri03.com.np](https://sachingiri03.com.np)
 
-- 💬 Ask me about **Hyperspectal Imagining, Generative AI, Robotics, Control Theory, Deep learning, react, Embedded systems**
+- 💬 Ask me about **Methane Detection and Quantification,Hyperspectal Imagining, Generative AI, Robotics, Control Theory, Deep learning, Embedded systems**
 
 - 📫 How to reach me **girisachin348@gmail.com**
 
