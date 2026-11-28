@@ -21,8 +21,6 @@
 
 - 📫 How to reach me **girisachin348@gmail.com**
 
-- 📄 Know about my experiences [https://lime-laurice-65.tiiny.site/](https://lime-laurice-65.tiiny.site/)
-
 ### Blogs posts
 <!-- BLOG-POST-LIST:START -->
 <!-- BLOG-POST-LIST:END -->
