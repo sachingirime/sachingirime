@@ -13,7 +13,7 @@
 - 🧠 Core Skills & Interests : **Physics-informed ML, Autonomous  Navigation & Control, ROS 2,  Uncertainty Quantification, Remote Sensing, Hyperspectral Image Processing, computer vision**
 
 
-- 📝 I regularly write articles on [https://medium.com/@suchingiri.me](https://medium.com/@suchingiri.me)
+- 📝 Find my research articles at [https://scholar.google.com/citations?user=LrVhPTsAAAAJ&hl=en](https://scholar.google.com/citations?user=LrVhPTsAAAAJ&hl=en)
 
 - 🚀 Visit my personal website at [https://sachingiri03.com.np](https://sachingiri03.com.np)
 
