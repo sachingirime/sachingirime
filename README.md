@@ -1,5 +1,5 @@
 <h1 align="center">Sachin Giri</h1>
-<p align="center">Ph.D. researcher, EECS @ UC Merced · Climate AI · Autonomous Robotics · Remote Sensing</p>
+<p align="center">Ph.D. researcher, EECS @ University of California, Merced · Climate AI · Autonomous Robotics · Remote Sensing</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1200&color=0E75B6&center=true&vCenter=true&width=560&lines=Physics-informed+ML+for+Earth+observation;Detecting+methane+from+hyperspectral+imagery;Guiding+UAVs+%26+UGVs+with+observability;Safe+RL+for+gas+source+localization" alt="Research focus"/>
