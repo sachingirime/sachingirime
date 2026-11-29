@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://sachingiri03.com.np"><img src="https://img.shields.io/badge/Website-0e75b6?style=flat&logo=googlechrome&logoColor=white" alt="Website"/></a>
   <a href="https://scholar.google.com/citations?user=LrVhPTsAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white" alt="Google Scholar"/></a>
-  <a href="https://www.linkedin.com/in/sachin-giri-080a11137/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/sachingiri03/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://medium.com/@suchingiri.me"><img src="https://img.shields.io/badge/Medium-000000?style=flat&logo=medium&logoColor=white" alt="Medium"/></a>
   <a href="https://huggingface.co/girisachin248"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black" alt="Hugging Face"/></a>
   <a href="https://www.kaggle.com/sachingiri348"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
