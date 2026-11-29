@@ -28,6 +28,10 @@ I build intelligent sensing and navigation systems for **environmental monitorin
 ### Latest writing
 
 <!-- BLOG-POST-LIST:START -->
+- [From Pixels to Prox: Understanding ISTA and FISTA with MNIST](https://medium.com/@suchingiri.me/from-pixels-to-prox-understanding-ista-and-fista-with-mnist-88460bbd5fed?source=rss-f63de6001be------2)
+- [Building an Intelligent Stock Trading Dashboard with Streamlit and Reinforcement Learning](https://medium.com/@suchingiri.me/building-an-intelligent-stock-trading-dashboard-with-streamlit-and-reinforcement-learning-99866d78c8b4?source=rss-f63de6001be------2)
+- [Unraveling High-Dimensional Data: t-SNE Analysis on AVIRIS-NG SWIR Bands](https://medium.com/@suchingiri.me/unraveling-high-dimensional-data-t-sne-analysis-on-aviris-ng-swir-bands-f68e59019515?source=rss-f63de6001be------2)
+- [Applying PCA on a Single Hyperspectral Image from the Methane Hotspot Dataset &lpar;MHS&rpar; derived from…](https://medium.com/@suchingiri.me/applying-pca-on-a-single-hyperspectral-image-from-the-methane-hotspot-dataset-mhs-derived-from-e63733574dcd?source=rss-f63de6001be------2)
 <!-- BLOG-POST-LIST:END -->
 
 <p>
