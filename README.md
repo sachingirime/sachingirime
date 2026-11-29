@@ -11,9 +11,11 @@
   <a href="mailto:girisachin348@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-I build intelligent sensing and navigation systems for **environmental monitoring**, with a focus on detecting and quantifying **methane emissions** using hyperspectral imaging and autonomous UAVs/UGVs.
+Ph.D. researcher in Electrical Engineering & Computer Science at UC Merced, focusing on the intersection of **autonomous robotics, remote sensing, and computer vision**.
 
-**Interests:** physics-informed ML · safe reinforcement learning · estimation & observability · hyperspectral image processing · ROS 2 · embedded systems
+My research centers on developing intelligent navigation and perception systems for **Earth observation and environmental monitoring**, specifically leveraging remotely sensed hyperspectral imaging and autonomous UAVs/UGVs for real-time **greenhouse gas (GHG) emission detection and quantification**.
+
+**Core Skills & Interests:** Physics-informed ML · Autonomous Navigation & Control · ROS 2 · Uncertainty Quantification · Remote Sensing · Hyperspectral Image Processing · Computer Vision
 
 ### Latest writing
 
