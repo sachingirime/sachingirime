@@ -2,6 +2,10 @@
 <p align="center">Ph.D. researcher, EECS @ UC Merced · Climate AI · Autonomous Robotics · Remote Sensing</p>
 
 <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1200&color=0E75B6&center=true&vCenter=true&width=560&lines=Detecting+methane+from+hyperspectral+imagery;Guiding+UAVs+%26+UGVs+with+observability;Safe+RL+for+gas+source+localization;Physics-informed+ML+for+Earth+observation" alt="Research focus"/>
+</p>
+
+<p align="center">
   <a href="https://sachingiri03.com.np"><img src="https://img.shields.io/badge/Website-0e75b6?style=flat&logo=googlechrome&logoColor=white" alt="Website"/></a>
   <a href="https://scholar.google.com/citations?user=LrVhPTsAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white" alt="Google Scholar"/></a>
   <a href="https://www.linkedin.com/in/sachin-giri-080a11137/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -16,15 +20,6 @@ Ph.D. researcher in Electrical Engineering & Computer Science at UC Merced, focu
 My research centers on developing intelligent navigation and perception systems for **Earth observation and environmental monitoring**, specifically leveraging remotely sensed hyperspectral imaging and autonomous UAVs/UGVs for real-time **greenhouse gas (GHG) emission detection and quantification**.
 
 **Core Skills & Interests:** Physics-informed ML · Autonomous Navigation & Control · ROS 2 · Uncertainty Quantification · Remote Sensing · Hyperspectral Image Processing · Computer Vision
-
-### Latest writing
-
-<!-- BLOG-POST-LIST:START -->
-- [From Pixels to Prox: Understanding ISTA and FISTA with MNIST](https://medium.com/@suchingiri.me/from-pixels-to-prox-understanding-ista-and-fista-with-mnist-88460bbd5fed?source=rss-f63de6001be------2)
-- [Building an Intelligent Stock Trading Dashboard with Streamlit and Reinforcement Learning](https://medium.com/@suchingiri.me/building-an-intelligent-stock-trading-dashboard-with-streamlit-and-reinforcement-learning-99866d78c8b4?source=rss-f63de6001be------2)
-- [Unraveling High-Dimensional Data: t-SNE Analysis on AVIRIS-NG SWIR Bands](https://medium.com/@suchingiri.me/unraveling-high-dimensional-data-t-sne-analysis-on-aviris-ng-swir-bands-f68e59019515?source=rss-f63de6001be------2)
-- [Applying PCA on a Single Hyperspectral Image from the Methane Hotspot Dataset &lpar;MHS&rpar; derived from…](https://medium.com/@suchingiri.me/applying-pca-on-a-single-hyperspectral-image-from-the-methane-hotspot-dataset-mhs-derived-from-e63733574dcd?source=rss-f63de6001be------2)
-<!-- BLOG-POST-LIST:END -->
 
 <p>
   <img src="https://img.shields.io/github/stars/sachingirime?affiliations=OWNER&label=Total%20stars&style=flat&color=0e75b6" alt="Total stars"/>
